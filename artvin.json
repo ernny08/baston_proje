@@ -1,0 +1,79 @@
+
+{
+  "hospital": "Artvin Belediyesi",
+  "version": 3,
+  "entry_card": "0096C98FB6",
+  "exit_card": "0096C98FB6",
+
+  "menu": {
+    "message": "Gitmek istediğiniz birimi seçin.",
+    "destinations": [
+      {
+        "id": "cashier",
+        "name": "Vezne"
+      },
+      {
+        "id": "registry",
+        "name": "Yazı İşleri"
+      }
+    ]
+  },
+
+  "destinations": [
+    {
+      "id": "cashier",
+      "name": "Vezne",
+
+      "start_instruction": "Belediye girişinden 20 metre düz ilerleyerek kesişim noktasına ulaşınız.",
+
+      "route": [
+        {
+          "card": "008E56AB26",
+          "instruction": "Kesişim noktasındasınız. Sola dönün. 15 metre ileride Vezne bölümüne ulaşacaksınız."
+        }
+      ],
+
+      "arrival_card": "008EBA3051",
+      "arrival_instruction": "Burası Vezne. Hoş geldiniz.",
+
+      "return_start_instruction": "Geri dönüş başlıyor. Kesişim noktasına ulaşmak için 15 metre geri ilerleyiniz.",
+
+      "return_route": [
+        {
+          "card": "008E56AB26",
+          "instruction": "Kesişim noktasındasınız. Belediye giriş kapısına ulaşmak için 20 metre düz ilerleyiniz."
+        }
+      ],
+
+      "return_finish_instruction": "Çıkış kapısındasınız. Navigasyon tamamlandı."
+    },
+
+    {
+      "id": "registry",
+      "name": "Yazı İşleri",
+
+      "start_instruction": "Belediye girişinden 20 metre düz ilerleyerek kesişim noktasına ulaşınız.",
+
+      "route": [
+        {
+          "card": "008E56AB26",
+          "instruction": "Kesişim noktasındasınız. Sağa dönün. 10 metre ileride Yazı İşleri bölümüne ulaşacaksınız."
+        }
+      ],
+
+      "arrival_card": "003D23F880",
+      "arrival_instruction": "Burası Yazı İşleri. Hoş geldiniz.",
+
+      "return_start_instruction": "Geri dönüş başlıyor. Kesişim noktasına ulaşmak için 10 metre geri ilerleyiniz.",
+
+      "return_route": [
+        {
+          "card": "008E56AB26",
+          "instruction": "Kesişim noktasındasınız. Belediye giriş kapısına ulaşmak için 20 metre düz ilerleyiniz."
+        }
+      ],
+
+      "return_finish_instruction": "Çıkış kapısındasınız. Navigasyon tamamlandı."
+    }
+  ]
+}

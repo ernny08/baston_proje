@@ -1,0 +1,119 @@
+
+{
+  "hospital": "Samsun Şehir Hastanesi",
+  "version": 3,
+  "entry_card": "003D485043",
+  "exit_card": "003D485043",
+
+  "menu": {
+    "message": "Gitmek istediğiniz bölümü seçin.",
+    "destinations": [
+      {
+        "id": "cardiology",
+        "name": "Kardiyoloji"
+      },
+      {
+        "id": "internal_medicine",
+        "name": "Dahiliye"
+      },
+      {
+        "id": "dermatology",
+        "name": "Dermatoloji"
+      }
+    ]
+  },
+
+  "destinations": [
+    {
+      "id": "cardiology",
+      "name": "Kardiyoloji",
+
+      "start_instruction": "Giriş kapısından 15 metre düz ilerleyerek ilk kesişim noktasına ulaşınız.",
+
+      "route": [
+        {
+          "card": "0049597F32",
+          "instruction": "Kesişim noktasındasınız. Sola dönün. 25 metre ileride Kardiyoloji bölümüne ulaşacaksınız."
+        }
+      ],
+
+      "arrival_card": "0096940064",
+      "arrival_instruction": "Burası Kardiyoloji. Hoş geldiniz.",
+
+      "return_start_instruction": "Geri dönüş başlıyor. İlk kesişim noktasına ulaşmak için 25 metre geri ilerleyiniz.",
+
+      "return_route": [
+        {
+          "card": "0049597F32",
+          "instruction": "İlk kesişim noktasındasınız. Hastane giriş kapısına ulaşmak için 15 metre düz ilerleyiniz."
+        }
+      ],
+
+      "return_finish_instruction": "Çıkış kapısındasınız. Navigasyon tamamlandı."
+    },
+
+    {
+      "id": "internal_medicine",
+      "name": "Dahiliye",
+
+      "start_instruction": "Giriş kapısından 15 metre düz ilerleyerek ilk kesişim noktasına ulaşınız.",
+
+      "route": [
+        {
+          "card": "0049597F32",
+          "instruction": "Kesişim noktasındasınız. Sağa dönün. 20 metre ileride Dahiliye bölümüne ulaşacaksınız."
+        }
+      ],
+
+      "arrival_card": "008DAE493F",
+      "arrival_instruction": "Burası Dahiliye. Hoş geldiniz.",
+
+      "return_start_instruction": "Geri dönüş başlıyor. İlk kesişim noktasına ulaşmak için 20 metre geri ilerleyiniz.",
+
+      "return_route": [
+        {
+          "card": "0049597F32",
+          "instruction": "İlk kesişim noktasındasınız. Hastane giriş kapısına ulaşmak için 15 metre düz ilerleyiniz."
+        }
+      ],
+
+      "return_finish_instruction": "Çıkış kapısındasınız. Navigasyon tamamlandı."
+    },
+
+    {
+      "id": "dermatology",
+      "name": "Dermatoloji",
+
+      "start_instruction": "Giriş kapısından 15 metre düz ilerleyerek ilk kesişim noktasına ulaşınız.",
+
+      "route": [
+        {
+          "card": "0049597F32",
+          "instruction": "İlk kesişim noktasındasınız. İkinci kesişim noktasına ulaşmak için 20 metre düz ilerleyiniz."
+        },
+        {
+          "card": "003D0F94C0",
+          "instruction": "İkinci kesişim noktasındasınız. Sağa dönün. 15 metre ileride Dermatoloji bölümüne ulaşacaksınız."
+        }
+      ],
+
+      "arrival_card": "008E5D43C5",
+      "arrival_instruction": "Burası Dermatoloji. Hoş geldiniz.",
+
+      "return_start_instruction": "Geri dönüş başlıyor. İkinci kesişim noktasına ulaşmak için 15 metre geri ilerleyiniz.",
+
+      "return_route": [
+        {
+          "card": "003D0F94C0",
+          "instruction": "İkinci kesişim noktasındasınız. İlk kesişim noktasına ulaşmak için 20 metre düz ilerleyiniz."
+        },
+        {
+          "card": "0049597F32",
+          "instruction": "İlk kesişim noktasındasınız. Hastane giriş kapısına ulaşmak için 15 metre düz ilerleyiniz."
+        }
+      ],
+
+      "return_finish_instruction": "Çıkış kapısındasınız. Navigasyon tamamlandı."
+    }
+  ]
+}
